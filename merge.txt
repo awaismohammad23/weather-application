@@ -1,1 +1,2 @@
 Line from master branch
+Line from merge-test branch
